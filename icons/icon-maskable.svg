@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="やきゅうのう マスター！">
+  <defs>
+    <radialGradient id="maskBg" cx="50%" cy="38%" r="68%">
+      <stop offset="0%" stop-color="#58c4ff" />
+      <stop offset="55%" stop-color="#38b66c" />
+      <stop offset="100%" stop-color="#1f8f4e" />
+    </radialGradient>
+    <radialGradient id="maskBall" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="75%" stop-color="#f1f5f9" />
+      <stop offset="100%" stop-color="#cbd5e1" />
+    </radialGradient>
+    <linearGradient id="maskBat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde047" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#maskBg)" />
+
+  <!-- Safe inner 80% zone -->
+  <g transform="translate(256 308) rotate(45) scale(0.76)">
+    <rect x="-86" y="-86" width="172" height="172" rx="18" fill="#e7b97c" stroke="#fff7ed" stroke-width="9" />
+    <rect x="-50" y="-50" width="100" height="100" rx="8" fill="#4cc45d" />
+  </g>
+
+  <g transform="translate(256 244) rotate(-35) scale(0.76)">
+    <rect x="-150" y="-12" width="105" height="24" rx="12" fill="#78350f" />
+    <path d="M-50 -10 L145 -24 Q170 -24 170 0 Q170 24 145 24 L-50 10 Z" fill="url(#maskBat)" stroke="#92400e" stroke-width="6" />
+  </g>
+
+  <g transform="translate(256 238) scale(0.78)">
+    <circle cx="0" cy="10" r="92" fill="#0f172a" opacity="0.18" />
+    <circle cx="0" cy="0" r="92" fill="url(#maskBall)" stroke="#e2e8f0" stroke-width="5" />
+    <path d="M-50 -68 Q-8 0 -50 68" fill="none" stroke="#ef4444" stroke-width="8" stroke-linecap="round" stroke-dasharray="10 10" />
+    <path d="M50 -68 Q8 0 50 68" fill="none" stroke="#ef4444" stroke-width="8" stroke-linecap="round" stroke-dasharray="10 10" />
+    <ellipse cx="-32" cy="-34" rx="18" ry="10" transform="rotate(-30 -32 -34)" fill="#ffffff" opacity="0.85" />
+  </g>
+
+  <path d="M140 120 L146 135 L161 141 L146 147 L140 162 L134 147 L119 141 L134 135 Z" fill="#fef08a" />
+  <path d="M372 118 L377 130 L389 135 L377 140 L372 152 L367 140 L355 135 L367 130 Z" fill="#fef08a" />
+</svg>

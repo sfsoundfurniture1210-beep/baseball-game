@@ -1,0 +1,288 @@
+/* Phase 3: Specialized Training Screens */
+.training-screen {
+  position: relative;
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 6px 10px 10px;
+  gap: 6px;
+}
+
+.training-hud {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 10px;
+  background: #ffffff;
+  border-radius: 16px;
+  border: 2px solid #cde0f5;
+  box-shadow: var(--shadow-sm);
+  flex-wrap: wrap;
+}
+
+.training-hud__left,
+.training-hud__right {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.hud-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #f1f6fb;
+  border: 1.5px solid var(--border-soft);
+  font-size: 0.78rem;
+  font-weight: 900;
+  color: var(--ink);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.hud-pill--gold {
+  background: #fef3c7;
+  border-color: #fbbf24;
+  color: #92400e;
+}
+
+.hud-pill--blue {
+  background: #dbeafe;
+  border-color: #60a5fa;
+  color: #1e40af;
+}
+
+.hud-toggle-btn {
+  min-height: 32px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 2px solid var(--border-soft);
+  background: #f8fbff;
+  font-size: 0.75rem;
+  font-weight: 900;
+  color: var(--ink-soft);
+}
+
+.hud-toggle-btn.is-active {
+  background: var(--team-light);
+  border-color: var(--team-primary);
+  color: var(--team-dark);
+}
+
+.scene-card {
+  flex: 0 0 auto;
+  padding: 8px 11px;
+  background: #ffffff;
+  border-radius: 15px;
+  border: 2px solid #cde0f5;
+  box-shadow: var(--shadow-sm);
+  font-size: clamp(0.8rem, 3.1vw, 0.92rem);
+  font-weight: 800;
+  color: var(--ink);
+  line-height: 1.38;
+}
+
+.training-stage {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 150px;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 3px solid #ffffff;
+  box-shadow: var(--shadow-sm);
+  background: #58c4ff;
+}
+
+.training-stage canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.training-panel {
+  flex: 0 0 auto;
+  background: #ffffff;
+  border-radius: 18px;
+  border: 2px solid var(--border-soft);
+  padding: 8px 10px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Timing feedback bar for batting training */
+.timing-feedback-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 8px 10px;
+  border-radius: 14px;
+  background: #f8fbff;
+  border: 2px solid #bfdbfe;
+}
+
+.timing-feedback-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.72rem;
+  font-weight: 900;
+  color: var(--ink-soft);
+}
+
+.timing-feedback-track {
+  position: relative;
+  height: 18px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #fca5a5 0%, #fde047 26%, #86efac 44%, #22c55e 50%, #86efac 56%, #fde047 74%, #fca5a5 100%);
+  border: 2px solid #334155;
+}
+
+.timing-feedback-ideal {
+  position: absolute;
+  top: -3px;
+  bottom: -3px;
+  width: 4px;
+  margin-left: -2px;
+  background: #0f172a;
+  border-radius: 2px;
+}
+
+.timing-feedback-pin {
+  position: absolute;
+  top: 50%;
+  width: 16px;
+  height: 16px;
+  margin-left: -8px;
+  margin-top: -8px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 3px solid #ef4444;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.35);
+}
+
+/* Grade badges */
+.grade-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.grade-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.grade-badge--double {
+  background: #fef08a;
+  border: 2px solid #eab308;
+  color: #854d0e;
+}
+
+.grade-badge--circle {
+  background: #dcfce7;
+  border: 2px solid #22c55e;
+  color: #14532d;
+}
+
+.grade-badge--cross {
+  background: #fee2e2;
+  border: 2px solid #ef4444;
+  color: #7f1d1d;
+}
+
+.training-feedback-text {
+  margin: 0;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.38;
+}
+
+/* Sign card for running training R9/R10 */
+.sign-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+  border: 2px solid #f59e0b;
+}
+
+.sign-card__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.sign-item {
+  padding: 6px 5px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1.5px solid #fcd34d;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.sign-item__part {
+  font-size: 0.82rem;
+  font-weight: 900;
+  color: #b45309;
+}
+
+.sign-item__action {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+/* Bunt direction buttons */
+.bunt-dir-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.btn-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+@media (max-height: 690px) {
+  .training-screen {
+    padding: 4px 8px 8px;
+    gap: 4px;
+  }
+  .training-stage {
+    min-height: 124px;
+  }
+  .training-hud {
+    padding: 4px 8px;
+  }
+  .scene-card {
+    padding: 6px 9px;
+    font-size: 0.78rem;
+  }
+  .training-panel {
+    padding: 6px 8px;
+    gap: 6px;
+  }
+}

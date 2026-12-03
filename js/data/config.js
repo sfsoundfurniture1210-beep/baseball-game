@@ -1,0 +1,148 @@
+export const STORAGE_KEY = 'yakyuno_kids_app_v1';
+export const MAX_PLAYERS = 4;
+
+export const TEAM_COLORS = [
+  {
+    id: 'blue',
+    label: 'あお',
+    primary: '#2563eb',
+    secondary: '#60a5fa',
+    dark: '#1d4ed8',
+    light: '#dbeafe',
+    capVisor: '#1e3a8a',
+    stripe: '#93c5fd',
+  },
+  {
+    id: 'red',
+    label: 'あか',
+    primary: '#ef4444',
+    secondary: '#f87171',
+    dark: '#b91c1c',
+    light: '#fee2e2',
+    capVisor: '#7f1d1d',
+    stripe: '#fca5a5',
+  },
+  {
+    id: 'yellow',
+    label: 'きいろ',
+    primary: '#eab308',
+    secondary: '#facc15',
+    dark: '#a16207',
+    light: '#fef9c3',
+    capVisor: '#713f12',
+    stripe: '#fde047',
+  },
+  {
+    id: 'green',
+    label: 'みどり',
+    primary: '#16a34a',
+    secondary: '#4ade80',
+    dark: '#15803d',
+    light: '#dcfce7',
+    capVisor: '#14532d',
+    stripe: '#86efac',
+  },
+  {
+    id: 'orange',
+    label: 'オレンジ',
+    primary: '#f97316',
+    secondary: '#fb923c',
+    dark: '#c2410c',
+    light: '#ffedd5',
+    capVisor: '#7c2d12',
+    stripe: '#fdba74',
+  },
+  {
+    id: 'purple',
+    label: 'むらさき',
+    primary: '#8b5cf6',
+    secondary: '#a78bfa',
+    dark: '#6d28d9',
+    light: '#ede9fe',
+    capVisor: '#4c1d95',
+    stripe: '#c4b5fd',
+  },
+];
+
+export const PRESET_NAMES = [
+  'はるき',
+  'ゆい',
+  'そうた',
+  'あおい',
+  'りく',
+  'ひなた',
+  'かいと',
+  'めい',
+  'れん',
+  'さくら',
+];
+
+export const LEVELS = {
+  easy: {
+    id: 'easy',
+    label: 'かんたん',
+    subLabel: '1・2ねんせい',
+    shortLabel: 'かんたん（1・2ねんせい）',
+    pitchSpeedScale: 0.72,
+    timingWindowMs: 260,
+    showZoneGuide: true,
+    showDecisionHint: true,
+    coachGreeting: 'まずは ボールを よく みて たのしく あそぼう！',
+  },
+  challenge: {
+    id: 'challenge',
+    label: 'チャレンジ',
+    subLabel: '3・4ねんせい',
+    shortLabel: 'チャレンジ（3・4ねんせい）',
+    pitchSpeedScale: 1.0,
+    timingWindowMs: 175,
+    showZoneGuide: false,
+    showDecisionHint: false,
+    coachGreeting: 'コース うちわけや じょうきょう はんだんに ちょうせん だ！',
+  },
+};
+
+export const SKILLS = [
+  {
+    id: 'eye',
+    label: 'せんきゅうがん',
+    shortLabel: 'みきわめ',
+    color: '#3b82f6',
+    desc: 'ボールだまを みのがす ちから',
+  },
+  {
+    id: 'contact',
+    label: 'ミート・うちわけ',
+    shortLabel: 'うちわけ',
+    color: '#ef4444',
+    desc: 'ひっぱり・ながしうちの わざ',
+  },
+  {
+    id: 'pitching',
+    label: 'はいきゅう',
+    shortLabel: 'はいきゅう',
+    color: '#8b5cf6',
+    desc: 'カウントに あわせた きゅうしゅ えらび',
+  },
+  {
+    id: 'defense',
+    label: 'しゅび・やきゅうのう',
+    shortLabel: 'しゅびのう',
+    color: '#10b981',
+    desc: 'アウトを とる はんだんと カバー',
+  },
+  {
+    id: 'running',
+    label: 'そうるい',
+    shortLabel: 'そうるい',
+    color: '#f59e0b',
+    desc: 'コーチャーを みて すばやく はしる',
+  },
+  {
+    id: 'bunt',
+    label: 'バント',
+    shortLabel: 'バント',
+    color: '#ec4899',
+    desc: 'ねらった ところに やさしく ころがす',
+  },
+];

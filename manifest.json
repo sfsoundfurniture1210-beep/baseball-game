@@ -1,0 +1,26 @@
+{
+  "name": "やきゅうのう マスター！",
+  "short_name": "やきゅうのう",
+  "description": "あそびながら やきゅうの ルールと わざを まなべる アプリ",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e8f6ff",
+  "theme_color": "#1f8f4e",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

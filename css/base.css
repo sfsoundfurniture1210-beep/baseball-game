@@ -1,0 +1,100 @@
+:root {
+  /* Stadium & UI palette */
+  --sky-top: #58c4ff;
+  --sky-bottom: #dcf5ff;
+  --turf-light: #4cc45d;
+  --turf-dark: #2f9e44;
+  --dirt-light: #e7b97c;
+  --dirt-dark: #c98f4c;
+  --cream-bg: #f6fbff;
+  --card-bg: #ffffff;
+  --ink: #1d2d44;
+  --ink-soft: #4e637a;
+  --border-soft: #dbe7f3;
+
+  /* Dynamic active player team colors (updated by state.js) */
+  --team-primary: #2563eb;
+  --team-secondary: #60a5fa;
+  --team-dark: #1d4ed8;
+  --team-light: #dbeafe;
+
+  /* Mode accent colors */
+  --shiai-from: #ff6b4a;
+  --shiai-to: #ef4444;
+  --shiai-lip: #b91c1c;
+
+  --tokkun-from: #fbbf24;
+  --tokkun-to: #f59e0b;
+  --tokkun-lip: #b45309;
+
+  --yakyuno-from: #34d399;
+  --yakyuno-to: #10b981;
+  --yakyuno-lip: #047857;
+
+  --kiroku-from: #60a5fa;
+  --kiroku-to: #3b82f6;
+  --kiroku-lip: #1d4ed8;
+
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --shadow-sm: 0 4px 12px rgba(29, 45, 68, 0.08);
+  --shadow-md: 0 10px 26px rgba(29, 45, 68, 0.14);
+
+  --font-rounded: "Hiragino Maru Gothic ProN", "BIZ UDGothic", "Yu Gothic UI", "Rounded Mplus 1c", system-ui, -apple-system, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  touch-action: manipulation;
+  -webkit-touch-callout: none;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: var(--cream-bg);
+  color: var(--ink);
+  font-family: var(--font-rounded);
+  line-height: 1.45;
+  touch-action: manipulation;
+  overscroll-behavior: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+}
+
+input,
+textarea {
+  -webkit-user-select: text;
+  user-select: text;
+  -webkit-touch-callout: default;
+  font-family: inherit;
+}
+
+button {
+  font-family: inherit;
+  touch-action: manipulation;
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: inherit;
+  padding: 0;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 2px;
+}
+
+img,
+svg {
+  display: block;
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#1f8f4e">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="やきゅうのう">
+  <title>やきゅうのう マスター！</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/layout.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/screens.css">
+  <link rel="stylesheet" href="./css/game.css">
+  <link rel="stylesheet" href="./css/training.css">
+  <link rel="stylesheet" href="./css/drills.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header id="top-bar" class="top-bar"></header>
+    <main id="screen-container" class="screen-container" aria-live="polite"></main>
+    <div id="modal-root" class="modal-root" aria-hidden="true"></div>
+    <div id="toast-root" class="toast-root" aria-live="polite"></div>
+  </div>
+  <noscript>
+    <p style="padding:24px;text-align:center;font-weight:700;">JavaScriptを オンにして あそんでね！</p>
+  </noscript>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
